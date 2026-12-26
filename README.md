@@ -1,32 +1,28 @@
 # Large cardinal research
 
-## No proto-Berkeley cardinal in ZF
+## There is no Berkeley cardinal in ZF
 
-[Read the proof](berkeley/No-Berkeley.md) · [Proof following Lean](berkeley/Single-fragment.md) · [Run the verification](berkeley/lean/README.md) · [Theorems](berkeley/lean/Verify.lean)
+[Read the proof](berkeley/No-Berkeley.md) · [Proof following Lean](berkeley/Single-fragment.md) · [Run the verification](berkeley/lean/README.md) · [Lean theorems](berkeley/lean/Verify.lean)
 
-The new argument rules out a **single Berkeley cardinal**, and hence a club Berkeley cardinal. It treats the weaker proto-Berkeley hypothesis, which asks only for a critical point below a fixed ordinal in each transitive set containing it. This research draft is open to independent scrutiny.
+**ZF rules out even a single proto-Berkeley cardinal.** This also rules out Berkeley and club Berkeley cardinals. In the [definition of Bagaria, Koellner and Woodin](https://events.math.unipd.it/aila2017/sites/default/files/BAGARIA.pdf#page=12), every transitive set containing the proposed cardinal as an element must admit an elementary self-embedding with critical point below it.
 
-The key step uses two embeddings that agree on small ordinals but separate a higher ordinal. A countable sequence of ultrafilters then forces an elementary map both to fix and to move the same critical point. The [definition used here](https://events.math.unipd.it/aila2017/sites/default/files/BAGARIA.pdf#page=12) follows Bagaria, Koellner and Woodin. The comparison builds on [Goldberg's work on choiceless axioms](https://arxiv.org/abs/2106.05916).
+The proof finds two embeddings that agree on small ordinals and disagree higher up. A countable sequence of ultrafilters then forces an elementary map both to fix and to move its critical point. The comparison builds on [Goldberg’s work on choiceless axioms](https://arxiv.org/abs/2106.05916).
 
-## What Lean verifies
+### What Lean verifies
 
 ```lean
 Bk.zf_proves_no_proto  : Bk.ZFProves  Bk.Test.singleSentence
 Bk.zf_entails_no_proto : Bk.ZFEntails Bk.Test.singleSentence
 ```
 
-The [closed sentence](berkeley/lean/Single.lean) excludes even maps passing just four tests in place of full elementarity. The first theorem proves that a finite first-order ZF tableau derivation exists. The second proves the sentence in every model of ZF. [Verify.lean](berkeley/lean/Verify.lean) also states the consequences for proto-Berkeley, Berkeley and club Berkeley cardinals.
+The [sentence](berkeley/lean/Single.lean) rules out even maps satisfying just four tests in place of full elementarity. Lean proves that a finite first-order ZF derivation exists and that the sentence holds in every model of ZF. [Verify.lean](berkeley/lean/Verify.lean) gives the consequences for the three cardinal notions.
 
-## Restricting Power Set to the constructible universe
+## Further results and open questions
 
-[Read the paper proof](berkeley/Restricted-Power-Set.md)
+The following results are paper arguments, open to independent review.
 
-Replacing Power Set by Power Set in $L$ preserves **all first-order arithmetic theorems and all provable recursive well-orders of ZF**. Full Separation, Replacement and Strong Collection can be retained.
+**Weakening Power Set.** Requiring Power Set only in $L$ preserves the first-order arithmetic theorems and the proof-theoretic ordinal of ZF. Whether this theory rules out club Berkeley remains open here. Under additional large-cardinal assumptions, a transitive model has a unique Berkeley cardinal, which is club Berkeley, even with power sets for all ordinals. [Assumptions and proof](berkeley/Restricted-Power-Set.md) · [How much Power Set survives](research-notes/Power-Set.md)
 
-There is also a conditional model construction. Given a totally Reinhardt $\lambda$ and one elementary embedding $V_{\lambda+1}\to V_{H+1}$ with critical point $\lambda$ and image $H$ of $\lambda$, the weaker base theory has a transitive set model with **exactly one Berkeley cardinal, which is club Berkeley**. Its $V_{\lambda+1}$ exists but has no power set. The consistency of the starting assumptions remains open here. This part has no Lean verification.
+**Rank Berkeley.** If a rank Berkeley cardinal exists, there are arbitrarily large weakly Mahlo cardinals. A related minimization of first disagreements gives a supremum of countable cofinality. The rank Berkeley hypothesis remains open here. [Proof and iterated reflection](research-notes/Rank-Berkeley-Mahlo.md) · [First disagreements of embeddings](research-notes/main/105-exact-od-cut.zh-CN.md)
 
-## Earlier two-cardinal argument
-
-[At most one Berkeley cardinal](berkeley/Proof.md) · [Finite-fragment proof](berkeley/Finite-fragment.md) · [Lean verification](berkeley/lean/README.md) · [Main theorems](berkeley/lean/Verify.lean)
-
-The earlier argument excludes [limit club Berkeley cardinals](https://par.nsf.gov/servlets/purl/10149501#page=20). It has a separate Lean proof that uses only one upper embedding.
+[Research notes and drafts](research-notes/README.md) · [中文导读](research-notes/README.zh-CN.md) · [Earlier two-cardinal proof](berkeley/Proof.md) · [Earlier finite fragment](berkeley/Finite-fragment.md)
