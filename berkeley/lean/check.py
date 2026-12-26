@@ -10,6 +10,19 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 TARGETS = (
+    "Bk.Audit.finite_iff_ZF",
+    "Bk.Audit.finite_iff_elementary",
+    "Bk.Audit.finite_iff_proto",
+    "Bk.Audit.reduction_rel",
+    "Bk.Audit.finiteZF_no_relFour",
+    "Bk.Audit.finiteZF_no_proto",
+    "Bk.zf_proves_no_proto",
+    "Bk.zf_proves_obstruction",
+    "Bk.zf_completeness",
+    "Bk.zf_entails_no_proto",
+    "Bk.ModelsZFAxioms.no_proto",
+    "Bk.ModelsZFAxioms.no_berkeley",
+    "Bk.ModelsZFAxioms.no_club",
     "Bk.zf_entails_obstruction",
     "Bk.ModelsZFAxioms.at_most_one",
     "Bk.ModelsZFAxioms.no_limit_club_berkeley",

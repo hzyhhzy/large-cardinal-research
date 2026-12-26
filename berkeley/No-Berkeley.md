@@ -1,6 +1,6 @@
 # Two embeddings and a countable test against proto-Berkeley cardinals
 
-*Research draft. Independent checks of the argument are welcome.*
+*Research draft. Independent checks of the argument are welcome. A [companion proof](Single-fragment.md) follows the [Lean verification](lean/README.md) using four fixed formulas in place of full elementarity.*
 
 ## Abstract
 
