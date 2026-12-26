@@ -2,7 +2,7 @@
 
 *Independent proof draft for review. No claim of priority is made.*
 
-We give an argument in ZF that there is at most one Berkeley cardinal. In particular, there is no limit club Berkeley cardinal. The argument leaves open the existence of a single Berkeley cardinal, including the possibility that it is club Berkeley.
+We give an argument in ZF that there is at most one Berkeley cardinal. In particular, there is no limit club Berkeley cardinal. The [subsequent two-embedding argument](No-Berkeley.md) treats a single proto-Berkeley cardinal.
 
 The key observation concerns an elementary embedding of rank segments with critical point $h$. From this embedding we obtain a sequence of ultrafilters on $h$. Every nontrivial elementary self-embedding of $V_h$ moves a set of ordinals large for at least one of these ultrafilters. A self-embedding of $V_{h+\omega}$ that fixes $h$ and the sequence must fix almost every ordinal below $h$ for each of the ultrafilters. A proto-Berkeley cardinal at or below $h$ would supply such an embedding with critical point below $h$.
 

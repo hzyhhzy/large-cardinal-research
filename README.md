@@ -1,13 +1,15 @@
 # Large cardinal research
 
-## At most one Berkeley cardinal in ZF
+## A proposed ZF refutation of proto-Berkeley cardinals
 
-[Proof](berkeley/Proof.md) · [Finite-fragment proof](berkeley/Finite-fragment.md) · [Lean verification](berkeley/lean/README.md) · [Main theorems](berkeley/lean/Verify.lean)
+[Read the proof](berkeley/No-Berkeley.md) · [The two embeddings](berkeley/No-Berkeley.md#2-two-embeddings-with-a-common-restriction) · [The countable test](berkeley/No-Berkeley.md#4-the-countable-test)
 
-The argument gives a negative answer for **limit club Berkeley cardinals**. Such a cardinal would itself be Berkeley and have unboundedly many Berkeley cardinals below it. The proof leaves open whether a single Berkeley cardinal or a single club Berkeley cardinal can exist in ZF.
+The new argument rules out a **single Berkeley cardinal**, and hence a club Berkeley cardinal. It treats the weaker proto-Berkeley hypothesis, which asks only for a critical point below a fixed ordinal in each transitive set containing it. This research draft is open to independent scrutiny.
 
-The key step associates a sequence of ultrafilters to an elementary embedding with critical point $h$. Each ultrafilter tests fixed points below $h$. The next ultrafilter in the sequence protects the comparison rank of the preceding one. Together they give a single parameter that rules out the responses required by a Berkeley cardinal at or below $h$.
+The key step uses two embeddings that agree on small ordinals but separate a higher ordinal. A countable sequence of ultrafilters then forces an elementary map both to fix and to move the same critical point. The [definition used here](https://events.math.unipd.it/aila2017/sites/default/files/BAGARIA.pdf#page=12) follows Bagaria, Koellner and Woodin. The comparison builds on [Goldberg's work on choiceless axioms](https://arxiv.org/abs/2106.05916).
 
-The [formalization](berkeley/lean/Verify.lean) proves that every model of the first-order axioms of ZF satisfies a closed sentence excluding the two required embedding properties. It suffices to test four formulas on the maps.
+## Earlier result with Lean verification
 
-This is a research draft, open to independent verification. It uses the definition of limit club Berkeley in [Bagaria, Koellner and Woodin, §3.4](https://par.nsf.gov/servlets/purl/10149501#page=20) and adapts the ultrafilter comparison from [Goldberg, §4](https://arxiv.org/pdf/2106.05916#page=17).
+[At most one Berkeley cardinal](berkeley/Proof.md) · [Finite-fragment proof](berkeley/Finite-fragment.md) · [Lean verification](berkeley/lean/README.md) · [Main theorems](berkeley/lean/Verify.lean)
+
+The earlier argument excludes [limit club Berkeley cardinals](https://par.nsf.gov/servlets/purl/10149501#page=20). Its Lean formalization proves a first-order ZF consequence using four tests on maps. At present this verification covers the earlier two-cardinal obstruction.
