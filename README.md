@@ -26,3 +26,5 @@ The following results are paper arguments, open to independent review.
 **Rank Berkeley.** If a rank Berkeley cardinal exists, there are arbitrarily large weakly Mahlo cardinals. A related minimization of first disagreements gives a supremum of countable cofinality. The rank Berkeley hypothesis remains open here. [Proof and iterated reflection](research-notes/Rank-Berkeley-Mahlo.md) · [First disagreements of embeddings](research-notes/main/105-exact-od-cut.zh-CN.md)
 
 [Research notes and drafts](research-notes/README.md) · [中文导读](research-notes/README.zh-CN.md) · [Earlier two-cardinal proof](berkeley/Proof.md) · [Earlier finite fragment](berkeley/Finite-fragment.md)
+
+**Reinhardt cardinals.** The author also ran eight AI agents in parallel for about a day to try to prove that the weaker Reinhardt cardinal hypothesis contradicts ZF, but found no contradiction. [Research notes](https://github.com/hzyhhzy/large-cardinal-research-notes)
