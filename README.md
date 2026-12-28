@@ -28,3 +28,10 @@ The following results are paper arguments, open to independent review.
 [Research notes and drafts](research-notes/README.md) · [中文导读](research-notes/README.zh-CN.md) · [Earlier two-cardinal proof](berkeley/Proof.md) · [Earlier finite fragment](berkeley/Finite-fragment.md)
 
 **Reinhardt cardinals.** The author also ran eight AI agents in parallel for about a day to try to prove that the weaker Reinhardt cardinal hypothesis contradicts ZF, but found no contradiction. [Research notes](https://github.com/hzyhhzy/large-cardinal-research-notes)
+
+## License
+
+The code and accompanying documentation are released under the
+[MIT License](LICENSE).
+
+If you use these results in academic work, please cite this repository.
